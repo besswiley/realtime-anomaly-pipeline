@@ -1,0 +1,3 @@
+top_k_bm25: 6
+top_k_dense: 6
+rerank: none

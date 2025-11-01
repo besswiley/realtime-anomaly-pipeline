@@ -1,0 +1,22 @@
+services:
+  es:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.15.3
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+    ports: ["9200:9200"]
+  api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    depends_on: [es]
+    ports: ["8000:8000"]
+    volumes:
+      - ./src:/app/src
+  ui:
+    image: python:3.11-slim
+    working_dir: /app
+    command: bash -lc "pip install -r requirements.txt && streamlit run app/streamlit_chat.py --server.port 8501 --server.headless true"
+    volumes:
+      - ./:/app
+    ports: ["8501:8501"]

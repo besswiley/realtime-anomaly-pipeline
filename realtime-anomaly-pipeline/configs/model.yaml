@@ -1,0 +1,10 @@
+algorithm: isolation_forest
+params:
+  n_estimators: 200
+  contamination: 0.02
+features:
+  - resp_time_ms
+  - bytes_out
+  - status_code
+  - cpu
+  - mem

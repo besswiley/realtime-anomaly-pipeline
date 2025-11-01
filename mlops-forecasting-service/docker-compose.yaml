@@ -1,0 +1,12 @@
+services:
+  airflow:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    environment:
+      - AIRFLOW__CORE__LOAD_EXAMPLES=False
+    ports: ["8080:8080"]
+    command: ["bash","-lc","airflow db init && airflow users create --username admin --password admin --firstname A --lastname B --role Admin --email a@b.com && airflow webserver & airflow scheduler"]
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./src:/opt/airflow/src

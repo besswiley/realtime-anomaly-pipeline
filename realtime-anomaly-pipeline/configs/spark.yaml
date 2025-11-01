@@ -1,0 +1,6 @@
+kafka:
+  bootstrap_servers: kafka:9092
+  input_topic: logs.raw
+  output_topic: logs.anomalies
+checkpoint_dir: /tmp/checkpoints/anomaly
+batch_interval_ms: 2000

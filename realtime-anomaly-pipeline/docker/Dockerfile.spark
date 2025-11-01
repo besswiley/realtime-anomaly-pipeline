@@ -1,0 +1,2 @@
+FROM bitnami/spark:3.5.1
+# Runtime will mount code via docker compose volume

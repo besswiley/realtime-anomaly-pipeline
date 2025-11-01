@@ -1,0 +1,7 @@
+index_name: docs
+bm25:
+  k1: 1.2
+  b: 0.75
+dense:
+  dims: 384
+  model: sentence-transformers/all-MiniLM-L6-v2

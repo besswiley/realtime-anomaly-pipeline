@@ -1,0 +1,29 @@
+[project]
+name = "rag-elastic-answers"
+version = "0.1.0"
+description = "rag-elastic-answers"
+requires-python = ">=3.11"
+authors = [{ name = "Allen Brown"}]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "black", "mypy", "isort", "pre-commit", "pytest-cov"]
+
+[tool.ruff]
+line-length = 100
+select = ["E","F","I","UP","B","SIM","PL","NP"]
+fix = true
+
+[tool.black]
+line-length = 100
+
+[tool.isort]
+profile = "black"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --disable-warnings"
+
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
+strict_optional = true

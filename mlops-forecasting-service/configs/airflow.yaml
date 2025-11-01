@@ -1,0 +1,4 @@
+schedule: "0 2 * * *"
+owner: allen
+retries: 1
+sla_minutes: 60

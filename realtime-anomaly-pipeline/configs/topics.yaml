@@ -1,0 +1,2 @@
+logs_topic: logs.raw
+anomalies_topic: logs.anomalies

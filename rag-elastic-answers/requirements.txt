@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+elasticsearch
+sentence-transformers
+numpy
+pandas
+streamlit
+opentelemetry-sdk
